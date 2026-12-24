@@ -6,9 +6,14 @@
 	<title>Akash Kashyap</title>
 	<meta name="description" content="Hi, I'm Akash. I research AI and put it into production, and make apps and games on the side.">
 	<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:wght@400;500;600&display=swap">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Akash Kashyap">
+	<meta property="og:description" content="I research AI and put it into production, and make apps and games on the side.">
+	<meta property="og:url" content="https://akashkashyaps.github.io/akashkashyap.github.io/">
+	<meta property="og:image" content="https://akashkashyaps.github.io/akashkashyap.github.io/images/share.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="preload" href="fonts/cal-sans.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,7 +31,6 @@
 		<div class="hero-copy">
 			<img class="avatar-lg" src="images/akash.webp" alt="Akash Kashyap" width="96" height="96">
 			<h1>Hi, I'm Akash.<br>I research AI and put it into production.</h1>
-			<p class="sub">I also help teams figure out what's worth building. The rest of the time I'm making apps and games I find nice or useful.</p>
 			<div class="actions">
 				<a class="btn btn-dark" href="mailto:akashkashyapshanthakumar@gmail.com">Say hi</a>
 				<a class="btn btn-light" href="https://github.com/akashkashyaps">GitHub</a>
@@ -39,195 +43,142 @@
 	</header>
 
 	<section class="section" id="work">
-		<h2>I take AI from idea to production</h2>
-		<p class="lead">I've published research on LLM chatbots, deployed models on Azure, automated Microsoft 365 workflows for teams, freelanced for clients and given talks on AI. Because I've done each of those jobs myself, I can tell early whether an AI idea is worth what it costs, build it if it is, and show the business what changed.</p>
-		<div class="grid-2">
-			<div class="card step">
-				<h3>Research</h3>
-				<p>Building and evaluating LLM systems: RAG and GraphRAG, knowledge graphs, AI agents and tool use, and multimodal pipelines with speech and avatars.</p>
-				<span class="tags"><span>LLM evaluation</span><span>RAG</span><span>Knowledge graphs</span><span>Agents</span><span>PyTorch</span><span>Hugging Face</span></span>
+		<h2>Every idea has to answer five questions</h2>
+		<p class="lead">A specialist goes deepest on one of them. I've worked on all five, so I keep them all in mind while I build.</p>
+		<figure class="index" id="index">
+			<svg class="radar" viewBox="4 24 452 350" role="img" aria-label="Spider graph of five capabilities, comparing Akash with one specialist role at a time. The values are in the table next to it.">
+				<g class="web"><polygon points="230.0,170.5 265.7,196.4 252.0,238.3 208.0,238.3 194.3,196.4"/><polygon points="230.0,133.0 301.3,184.8 274.1,268.7 185.9,268.7 158.7,184.8"/><polygon points="230.0,95.5 337.0,173.2 296.1,299.0 163.9,299.0 123.0,173.2"/><polygon points="230.0,58.0 372.7,161.6 318.2,329.4 141.8,329.4 87.3,161.6"/><line x1="230" y1="208" x2="230.0" y2="58.0"/><line x1="230" y1="208" x2="372.7" y2="161.6"/><line x1="230" y1="208" x2="318.2" y2="329.4"/><line x1="230" y1="208" x2="141.8" y2="329.4"/><line x1="230" y1="208" x2="87.3" y2="161.6"/></g>
+				<polygon class="shape them" points="230.0,140.5 365.5,164.0 274.1,268.7 199.1,250.5 187.2,194.1"/>
+				<polygon class="shape me" points="230.0,88.0 351.3,168.6 311.1,319.6 166.5,295.4 123.0,173.2"/>
+				<g class="dots"><circle cx="230.0" cy="88.0" r="4.5"/><circle cx="351.3" cy="168.6" r="4.5"/><circle cx="311.1" cy="319.6" r="4.5"/><circle cx="166.5" cy="295.4" r="4.5"/><circle cx="123.0" cy="173.2" r="4.5"/></g>
+				<g class="axis"><text x="230" y="44" text-anchor="middle">Scoping</text><text x="382" y="167" text-anchor="start">R&amp;D</text><text x="318" y="357" text-anchor="middle">Production</text><text x="142" y="357" text-anchor="middle">Adoption</text><text x="78" y="158" text-anchor="end">Business<tspan x="78" dy="18">impact</tspan></text></g>
+			</svg>
+			<div class="index-side">
+				<fieldset class="picks">
+					<legend>Compare me with a specialist</legend>
+					<label><input type="radio" name="role" value="Researcher" data-v="45,95,50,35,30,51" checked><span>Researcher</span></label>
+					<label><input type="radio" name="role" value="AI engineer" data-v="60,80,92,55,55,68"><span>AI engineer</span></label>
+					<label><input type="radio" name="role" value="UX designer" data-v="70,45,40,93,45,59"><span>UX designer</span></label>
+					<label><input type="radio" name="role" value="Consultant" data-v="90,30,30,72,86,62"><span>Consultant</span></label>
+					<label><input type="radio" name="role" value="Business analyst" data-v="84,25,25,60,92,57"><span>Business analyst</span></label>
+				</fieldset>
+				<table>
+					<thead><tr><th scope="col"><span class="sr">Capability</span></th><th scope="col" class="k-me">Akash</th><th scope="col" class="k-them" aria-live="polite">Researcher</th></tr></thead>
+					<tbody>
+						<tr><th scope="row">Scoping</th><td>80</td><td class="t">45</td></tr>
+						<tr><th scope="row">R&amp;D</th><td>85</td><td class="t">95</td></tr>
+						<tr><th scope="row">Production</th><td>92</td><td class="t">50</td></tr>
+						<tr><th scope="row">Adoption</th><td>72</td><td class="t">35</td></tr>
+						<tr><th scope="row">Business impact</th><td>75</td><td class="t">30</td></tr>
+						<tr class="total"><th scope="row">Overall<small>Average of all five</small></th><td>81</td><td class="t">51</td></tr>
+					</tbody>
+				</table>
 			</div>
-			<div class="card step">
-				<h3>Production</h3>
-				<p>Deploying models as reliable services, monitoring them, and connecting them to the systems a business already runs on.</p>
-				<span class="tags"><span>Azure</span><span>Docker</span><span>FastAPI</span><span>Linux</span><span>Monitoring</span><span>Integrations</span></span>
+		</figure>
+		<p class="bench-note">The numbers are made up to make the comparison easy to see. They aren't scores I gave myself.</p>
+
+
+		<h3 class="bench-h">How I answer them</h3>
+		<dl class="answers">
+			<div><dt>Is it worth building?</dt><dd>I start with how the work gets done today. In my current job that means time and motion studies and process maps, so I know where the time really goes before I build anything.</dd></div>
+			<div><dt>Can it be done, and how?</dt><dd>I test it. That covers RAG, knowledge graphs, agents, and models that handle speech and video. Some of it became a <a href="https://doi.org/10.1007/978-3-031-78857-4_3">published paper</a>.</dd></div>
+			<div><dt>Will it keep running?</dt><dd>I look after the whole Azure setup for our automation and AI projects, so what I build doesn't stop at a demo.</dd></div>
+			<div><dt>Will people use it and trust it?</dt><dd>I explain it in their language, and keep a person in charge of the decisions that matter.</dd></div>
+			<div><dt>Does it pay for itself?</dt><dd>I do the ROI analysis, which is part of my current job too. Projects I've worked on have cut a cloud bill by about 42%, saved $2.4K a month on paid APIs, and taken 70% off the time spent marking at a university.</dd></div>
+		</dl>
+
+		<div class="card feature robin" id="robin">
+			<div>
+				<h2>Meet ROBIN</h2>
+				<p>A digital human you can talk to. Ask him something out loud and he listens, looks it up in his own knowledge base, and talks back with a lip-synced face.</p>
+				<p>Over 100 visitors met him at a university open day, and 95% of the feedback was positive.</p>
+				<span class="tags"><span>RAG</span><span>Speech</span><span>FastAPI</span><span>Audio2Face</span><span>Unreal Engine</span></span>
+				<a class="btn btn-dark" href="https://github.com/akashkashyaps/ROBIN-RAG">See it on GitHub</a>
 			</div>
-			<div class="card step">
-				<h3>Automation</h3>
-				<p>Automating workflows inside Microsoft 365 and outside it through APIs. Usually human-in-the-loop, so people stay in control of the decisions that matter.</p>
-				<span class="tags"><span>Power Automate</span><span>Excel macros</span><span>APIs</span><span>Human-in-the-loop</span></span>
-			</div>
-			<div class="card step">
-				<h3>Consulting</h3>
-				<p>Gathering requirements, explaining things in each audience's language, and working out where AI actually pays off.</p>
-				<span class="tags"><span>Requirements</span><span>ROI analysis</span><span>Bottleneck analysis</span><span>Process improvement</span></span>
-			</div>
+			<video controls playsinline preload="metadata" poster="images/robin.webp" width="560" height="700" aria-label="ROBIN answering a question about Nottingham out loud"><source src="video/robin.mp4" type="video/mp4"></video>
 		</div>
 
-		<h3 class="bench-h">Capability Index</h3>
-		<div class="legend"><span><i style="background:#7c3aed"></i>Researcher</span><span><i style="background:#2563eb"></i>AI engineer</span><span><i style="background:#15803d"></i>UX designer</span><span><i style="background:#0f766e"></i>Consultant</span><span><i style="background:#c2410c"></i>Business analyst</span><span><i style="background:#111111"></i>Akash</span></div>
-		<div class="bench">
-			<figure class="card chart overall">
-				<figcaption>
-					<h3><span class="swatch" style="background:#111111"></span>Overall</h3>
-					<p>Average of scoping, R&amp;D, production, adoption and business impact. Higher is better.</p>
-				</figcaption>
-				<div class="plot" role="img" aria-label="Overall: Akash 86, AI engineer 68, Consultant 62, UX designer 59, Business analyst 57, Researcher 51">
-					<div class="bars">
-						<div class="col me"><span class="val">86</span><span class="bar" style="height:74.0%;background:#111111"></span></div>
-						<div class="col"><span class="val">68</span><span class="bar" style="height:58.5%;background:#2563eb"></span></div>
-						<div class="col"><span class="val">62</span><span class="bar" style="height:53.3%;background:#0f766e"></span></div>
-						<div class="col"><span class="val">59</span><span class="bar" style="height:50.7%;background:#15803d"></span></div>
-						<div class="col"><span class="val">57</span><span class="bar" style="height:49.0%;background:#c2410c"></span></div>
-						<div class="col"><span class="val">51</span><span class="bar" style="height:43.9%;background:#7c3aed"></span></div>
-					</div>
-					<div class="labels" aria-hidden="true">
-						<div class="col me"><span class="lbl">Akash</span></div>
-						<div class="col"><span class="lbl">AI engineer</span></div>
-						<div class="col"><span class="lbl">Consultant</span></div>
-						<div class="col"><span class="lbl">UX designer</span></div>
-						<div class="col"><span class="lbl">Business analyst</span></div>
-						<div class="col"><span class="lbl">Researcher</span></div>
-					</div>
+		<div class="proof" id="proof">
+			<img src="images/cat.webp" alt="Meme of a suspicious cat staring into the camera: I seriously don't understand why we need birth certificates, like I promise you I was born" width="899" height="997" loading="lazy">
+			<div>
+				<h3 class="bench-h">Proof or it didn't happen 🤨</h3>
+				<p>Um, akshually 🤓☝🏼 a lot of my work was internal, so the companies keep the receipts. Here's what's already public.</p>
+				<div class="receipts">
+					<button type="button" data-receipt="r-paper" aria-haspopup="dialog"><span aria-hidden="true">📄</span>The paper</button>
+					<button type="button" data-receipt="r-talks" aria-haspopup="dialog"><span aria-hidden="true">🎤</span>The talks</button>
+					<button type="button" data-receipt="r-poster" aria-haspopup="dialog"><span aria-hidden="true">📌</span>The poster</button>
+					<button type="button" data-receipt="r-certificate" aria-haspopup="dialog"><span aria-hidden="true">🎓</span>An actual certificate</button>
 				</div>
-			</figure>
-			<figure class="card chart">
-				<figcaption>
-					<h3><span class="swatch" style="background:#0f766e"></span>Scoping</h3>
-					<p>Deciding what to build, and why. Higher is better.</p>
-				</figcaption>
-				<div class="plot" role="img" aria-label="Scoping: Consultant 90, Akash 86, Business analyst 84, UX designer 70, AI engineer 60, Researcher 45">
-					<div class="bars">
-						<div class="col"><span class="val">90</span><span class="bar" style="height:77.4%;background:#0f766e"></span></div>
-						<div class="col me"><span class="val">86</span><span class="bar" style="height:74.0%;background:#111111"></span></div>
-						<div class="col"><span class="val">84</span><span class="bar" style="height:72.2%;background:#c2410c"></span></div>
-						<div class="col"><span class="val">70</span><span class="bar" style="height:60.2%;background:#15803d"></span></div>
-						<div class="col"><span class="val">60</span><span class="bar" style="height:51.6%;background:#2563eb"></span></div>
-						<div class="col"><span class="val">45</span><span class="bar" style="height:38.7%;background:#7c3aed"></span></div>
-					</div>
-					<div class="labels" aria-hidden="true">
-						<div class="col"><span class="lbl">Consultant</span></div>
-						<div class="col me"><span class="lbl">Akash</span></div>
-						<div class="col"><span class="lbl">Business analyst</span></div>
-						<div class="col"><span class="lbl">UX designer</span></div>
-						<div class="col"><span class="lbl">AI engineer</span></div>
-						<div class="col"><span class="lbl">Researcher</span></div>
-					</div>
-				</div>
-			</figure>
-			<figure class="card chart">
-				<figcaption>
-					<h3><span class="swatch" style="background:#7c3aed"></span>R&amp;D</h3>
-					<p>Research, experiments and prototypes. Higher is better.</p>
-				</figcaption>
-				<div class="plot" role="img" aria-label="R&amp;D: Researcher 95, Akash 85, AI engineer 80, UX designer 45, Consultant 30, Business analyst 25">
-					<div class="bars">
-						<div class="col"><span class="val">95</span><span class="bar" style="height:81.7%;background:#7c3aed"></span></div>
-						<div class="col me"><span class="val">85</span><span class="bar" style="height:73.1%;background:#111111"></span></div>
-						<div class="col"><span class="val">80</span><span class="bar" style="height:68.8%;background:#2563eb"></span></div>
-						<div class="col"><span class="val">45</span><span class="bar" style="height:38.7%;background:#15803d"></span></div>
-						<div class="col"><span class="val">30</span><span class="bar" style="height:25.8%;background:#0f766e"></span></div>
-						<div class="col"><span class="val">25</span><span class="bar" style="height:21.5%;background:#c2410c"></span></div>
-					</div>
-					<div class="labels" aria-hidden="true">
-						<div class="col"><span class="lbl">Researcher</span></div>
-						<div class="col me"><span class="lbl">Akash</span></div>
-						<div class="col"><span class="lbl">AI engineer</span></div>
-						<div class="col"><span class="lbl">UX designer</span></div>
-						<div class="col"><span class="lbl">Consultant</span></div>
-						<div class="col"><span class="lbl">Business analyst</span></div>
-					</div>
-				</div>
-			</figure>
-			<figure class="card chart">
-				<figcaption>
-					<h3><span class="swatch" style="background:#2563eb"></span>Production</h3>
-					<p>Building it and keeping it running. Higher is better.</p>
-				</figcaption>
-				<div class="plot" role="img" aria-label="Production: AI engineer 92, Akash 92, Researcher 50, UX designer 40, Consultant 30, Business analyst 25">
-					<div class="bars">
-						<div class="col"><span class="val">92</span><span class="bar" style="height:79.1%;background:#2563eb"></span></div>
-						<div class="col me"><span class="val">92</span><span class="bar" style="height:79.1%;background:#111111"></span></div>
-						<div class="col"><span class="val">50</span><span class="bar" style="height:43.0%;background:#7c3aed"></span></div>
-						<div class="col"><span class="val">40</span><span class="bar" style="height:34.4%;background:#15803d"></span></div>
-						<div class="col"><span class="val">30</span><span class="bar" style="height:25.8%;background:#0f766e"></span></div>
-						<div class="col"><span class="val">25</span><span class="bar" style="height:21.5%;background:#c2410c"></span></div>
-					</div>
-					<div class="labels" aria-hidden="true">
-						<div class="col"><span class="lbl">AI engineer</span></div>
-						<div class="col me"><span class="lbl">Akash</span></div>
-						<div class="col"><span class="lbl">Researcher</span></div>
-						<div class="col"><span class="lbl">UX designer</span></div>
-						<div class="col"><span class="lbl">Consultant</span></div>
-						<div class="col"><span class="lbl">Business analyst</span></div>
-					</div>
-				</div>
-			</figure>
-			<figure class="card chart">
-				<figcaption>
-					<h3><span class="swatch" style="background:#15803d"></span>Adoption</h3>
-					<p>Getting people to use it and trust it. Higher is better.</p>
-				</figcaption>
-				<div class="plot" role="img" aria-label="Adoption: UX designer 93, Akash 82, Consultant 72, Business analyst 60, AI engineer 55, Researcher 35">
-					<div class="bars">
-						<div class="col"><span class="val">93</span><span class="bar" style="height:80.0%;background:#15803d"></span></div>
-						<div class="col me"><span class="val">82</span><span class="bar" style="height:70.5%;background:#111111"></span></div>
-						<div class="col"><span class="val">72</span><span class="bar" style="height:61.9%;background:#0f766e"></span></div>
-						<div class="col"><span class="val">60</span><span class="bar" style="height:51.6%;background:#c2410c"></span></div>
-						<div class="col"><span class="val">55</span><span class="bar" style="height:47.3%;background:#2563eb"></span></div>
-						<div class="col"><span class="val">35</span><span class="bar" style="height:30.1%;background:#7c3aed"></span></div>
-					</div>
-					<div class="labels" aria-hidden="true">
-						<div class="col"><span class="lbl">UX designer</span></div>
-						<div class="col me"><span class="lbl">Akash</span></div>
-						<div class="col"><span class="lbl">Consultant</span></div>
-						<div class="col"><span class="lbl">Business analyst</span></div>
-						<div class="col"><span class="lbl">AI engineer</span></div>
-						<div class="col"><span class="lbl">Researcher</span></div>
-					</div>
-				</div>
-			</figure>
-			<figure class="card chart">
-				<figcaption>
-					<h3><span class="swatch" style="background:#c2410c"></span>Business impact</h3>
-					<p>Cost, return, and making the case for it. Higher is better.</p>
-				</figcaption>
-				<div class="plot" role="img" aria-label="Business impact: Business analyst 92, Consultant 86, Akash 84, AI engineer 55, UX designer 45, Researcher 30">
-					<div class="bars">
-						<div class="col"><span class="val">92</span><span class="bar" style="height:79.1%;background:#c2410c"></span></div>
-						<div class="col"><span class="val">86</span><span class="bar" style="height:74.0%;background:#0f766e"></span></div>
-						<div class="col me"><span class="val">84</span><span class="bar" style="height:72.2%;background:#111111"></span></div>
-						<div class="col"><span class="val">55</span><span class="bar" style="height:47.3%;background:#2563eb"></span></div>
-						<div class="col"><span class="val">45</span><span class="bar" style="height:38.7%;background:#15803d"></span></div>
-						<div class="col"><span class="val">30</span><span class="bar" style="height:25.8%;background:#7c3aed"></span></div>
-					</div>
-					<div class="labels" aria-hidden="true">
-						<div class="col"><span class="lbl">Business analyst</span></div>
-						<div class="col"><span class="lbl">Consultant</span></div>
-						<div class="col me"><span class="lbl">Akash</span></div>
-						<div class="col"><span class="lbl">AI engineer</span></div>
-						<div class="col"><span class="lbl">UX designer</span></div>
-						<div class="col"><span class="lbl">Researcher</span></div>
-					</div>
-				</div>
-			</figure>
+			</div>
 		</div>
-		<p class="bench-note">The numbers are made up to make the comparison easy to see. They aren't scores I gave myself.</p>
+		<dialog class="receipt" id="r-paper" aria-labelledby="r-paper-t">
+			<div>
+				<h3 id="r-paper-t">The paper 📄</h3>
+				<dl>
+					<dt>Item</dt><dd>Retrieval Augmented Large Language Model Chatbots in Higher Education: A Study on University Open Days</dd>
+					<dt>Where</dt><dd>UKCI 2024</dd>
+					<dt>Publisher</dt><dd>Springer</dd>
+					<dt>With</dt><dd>F. Fassihi-Tash, A. Lotfi, J.J. Bird</dd>
+				</dl>
+				<p class="sum"><span>Total</span><span>Peer reviewed</span></p>
+				<a class="btn btn-dark" href="https://doi.org/10.1007/978-3-031-78857-4_3">Read the paper</a>
+				<form method="dialog"><button class="btn btn-light">Close</button></form>
+			</div>
+		</dialog>
+		<dialog class="receipt" id="r-talks" aria-labelledby="r-talks-t">
+			<div>
+				<h3 id="r-talks-t">The talks 🎤</h3>
+				<dl>
+					<dt>DSAI, 2024</dt><dd>How to Implement Large Language Models to Enhance Business Efficiency: Why and How?</dd>
+					<dt>Google AI Roadshow, 2024</dt><dd>Enhancing Explainability and Mitigating Hallucinations in LLMs with Knowledge Graphs</dd>
+				</dl>
+				<p class="sum"><span>Total</span><span>2 invited talks</span></p>
+				<form method="dialog"><button class="btn btn-light">Close</button></form>
+			</div>
+		</dialog>
+		<dialog class="receipt" id="r-poster" aria-labelledby="r-poster-t">
+			<div>
+				<h3 id="r-poster-t">The poster 📌</h3>
+				<dl>
+					<dt>Item</dt><dd>Conversational Chatbots for University Open Days</dd>
+					<dt>Where</dt><dd>CIRIS 2024, Nottingham Trent University</dd>
+				</dl>
+				<p class="sum"><span>Total</span><span>Printed and presented</span></p>
+				<form method="dialog"><button class="btn btn-light">Close</button></form>
+			</div>
+		</dialog>
+		<dialog class="receipt" id="r-certificate" aria-labelledby="r-certificate-t">
+			<div>
+				<h3 id="r-certificate-t">An actual certificate 🎓</h3>
+				<dl>
+					<dt>Item</dt><dd>MSc Business Analytics</dd>
+					<dt>Where</dt><dd>University of Nottingham</dd>
+				</dl>
+				<p class="sum"><span>Total</span><span>Still no birth certificate</span></p>
+				<form method="dialog"><button class="btn btn-light">Close</button></form>
+			</div>
+		</dialog>
+
+		<div class="story">
+			<h3 class="bench-h">I didn't start in AI</h3>
+			<p>I studied finance in Bengaluru, helped restaurants with their menus and marketing, filmed property videos, and worked in retail at Nottingham Forest FC.</p>
+			<p>Then came business analytics, AI research and putting models into production. I've seen a lot of different work from the inside, and it all turns out useful.</p>
+		</div>
 	</section>
 
 	<section class="section" id="making">
 		<h2>Side projects with big plans</h2>
-		<div class="card feature">
+		<div class="card feature banner" id="kere">
+			<img src="images/kere.webp" alt="Cantonment 1946: Kere title art. A lake at dusk, lit gold on one side and blue on the other, with a line of posts running between them" width="899" height="374">
 			<div>
 				<h2>Cantonment 1946: Kere</h2>
 				<p>A detective game set in Bangalore in July 1946, a year before Independence. The city is split between the Mysore State city and the British Cantonment, each with its own police. A surveyor is found dead in the dry bed of Sampangi tank, right on the line between them.</p>
 				<p>You play Ravi, a studio photographer hired to find out what happened. Shoot the evidence on a limited stock of glass plates, develop them in your darkroom, question suspects who all have something to hide, and piece the night together on your timeline board.</p>
 				<span class="tags"><span>Detective game</span><span>Godot</span><span>Blender</span></span>
-				<span class="btn btn-dark">Coming to Steam</span>
+				<span class="soon">Coming to Steam</span>
 			</div>
-			<img class="feature-art" src="images/kere.webp" alt="Cantonment 1946: Kere key art: a man in a white dhoti stands in a dim brick room beside an open door" width="320" height="320" loading="lazy">
 		</div>
-		<div class="card feature">
+		<div class="card feature" id="lexi">
 			<div>
 				<h2>Lexi</h2>
 				<p>A gamified English learning platform for school children in low-resource settings. Kids chat with an AI tutor, play 3D grammar games and read stories.</p>
@@ -237,7 +188,7 @@
 			</div>
 			<img class="feature-art" src="images/lexi.webp" alt="Grammar Runner from Lexi: a fox runs down a path towards gates labelled eats, eat and eating" width="320" height="320" loading="lazy">
 		</div>
-		<a class="card feature" href="https://play.google.com/store/apps/details?id=com.nowomp.app">
+		<a class="card feature" id="nowomp" href="https://play.google.com/store/apps/details?id=com.nowomp.app">
 			<div>
 				<h2>No Womp</h2>
 				<p>I wanted a gym app that doesn't let me off the hook. Miss a workout and you either burn a freeze token or make it up within 48 hours. Otherwise your streak goes back to zero.</p>
@@ -246,18 +197,10 @@
 			</div>
 			<img class="feature-mark" src="images/nowomp.webp" alt="No Womp app icon: a pixel-art penguin with flame eyes" width="180" height="180">
 		</a>
-		<div class="grid-2">
-			<div class="card lab">
-				<span class="status">Experimenting</span>
-				<h3>A multi-agent system that runs my YouTube channel</h3>
-				<p>Agents find topics worth a video, edit my footage through Claude Code with an open-source video editor and motion graphics framework, and use vidIQ to write titles and schedule uploads based on stats. It's human-in-the-loop: I shoot my opinions and review the edit before anything goes public.</p>
-				<ol class="flow"><li><span>Research</span></li><li class="me"><span>I shoot</span></li><li><span>Edit</span></li><li class="me"><span>I review</span></li><li><span>Schedule</span></li></ol>
-			</div>
-			<div class="card lab">
-				<span class="status">Experimenting</span>
-				<h3>A Minecraft mod that teaches English</h3>
-				<p>A mod for kids in low-resource settings learning English as a second language. I'm building it with teachers, for classrooms as they are today, not as I assume they are.</p>
-			</div>
+		<div class="card lab">
+			<span class="status">Experimenting</span>
+			<h3>A Minecraft mod that teaches English</h3>
+			<p>A mod for kids in low-resource settings learning English as a second language. I'm building it with teachers, for classrooms as they are today, not as I assume they are.</p>
 		</div>
 	</section>
 
@@ -265,11 +208,11 @@
 		<h2>Behind the camera</h2>
 		<p class="lead">I shoot photos and videos, and edit and colour grade them myself. Mostly travel, plus whatever I find nice or useful at the time.</p>
 		<div class="photos">
-			<img class="wide" src="images/photos/aurora.webp" alt="Green aurora over a dark night sky" loading="lazy">
-			<img src="images/photos/sunset.webp" alt="Sun setting behind a hillside as two birds fly past" loading="lazy">
-			<img src="images/photos/moon.webp" alt="A red-orange moon in a black sky" loading="lazy">
-			<img src="images/photos/sea.webp" alt="Two seabirds on dark rocks above churning turquoise water" loading="lazy">
-			<img src="images/photos/rainbow.webp" alt="A rainbow dropping into a dark blue sea" loading="lazy">
+			<img class="wide" src="images/photos/aurora.webp" alt="Green aurora over a dark night sky" width="1400" height="1050" loading="lazy">
+			<img src="images/photos/sunset.webp" alt="Sun setting behind a hillside as two birds fly past" width="900" height="1200" loading="lazy">
+			<img src="images/photos/moon.webp" alt="A red-orange moon in a black sky" width="900" height="1200" loading="lazy">
+			<img src="images/photos/sea.webp" alt="Two seabirds on dark rocks above churning turquoise water" width="900" height="1200" loading="lazy">
+			<img src="images/photos/rainbow.webp" alt="A rainbow dropping into a dark blue sea" width="900" height="1200" loading="lazy">
 		</div>
 		<h3 class="sub-h">Videos</h3>
 		<div class="grid-3 videos">
@@ -283,8 +226,8 @@
 	<section class="section">
 		<div class="cta">
 			<img class="avatar-lg" src="images/akash.webp" alt="" width="72" height="72">
-			<h2>Got a project in mind?</h2>
-			<p>Or just want to chat about any of this? Email me and I'll reply.</p>
+			<h2>Let's talk</h2>
+			<p>Work, an idea, or just a chat.</p>
 			<a class="btn btn-white" href="mailto:akashkashyapshanthakumar@gmail.com">Say hi</a>
 		</div>
 	</section>
@@ -299,5 +242,46 @@
 			<a href="https://www.youtube.com/@akashkashyapyt">YouTube</a>
 		</div>
 	</footer>
+	<script>
+	// Capability Index: morph the comparison shape to the chosen role
+	(function () {
+		var shape = document.querySelector('.them'), head = document.querySelector('.k-them');
+		var cells = document.querySelectorAll('.index td.t'), picks = document.querySelectorAll('.picks input');
+		var still = matchMedia('(prefers-reduced-motion: reduce)'), now, frame;
+		function read(input) { return input.dataset.v.split(',').map(Number); }
+		function draw(v) {
+			now = v;
+			shape.setAttribute('points', v.slice(0, 5).map(function (n, i) {
+				var a = (72 * i - 90) * Math.PI / 180, r = n * 1.5;
+				return (230 + r * Math.cos(a)).toFixed(1) + ',' + (208 + r * Math.sin(a)).toFixed(1);
+			}).join(' '));
+		}
+		function show(input) {
+			var from = now, to = read(input), start = performance.now();
+			head.textContent = input.value;
+			cells.forEach(function (c, i) { c.textContent = to[i]; });
+			cancelAnimationFrame(frame);
+			if (still.matches) return draw(to);
+			(function step(t) {
+				var p = Math.min(1, Math.max(0, (t - start) / 450)), e = 1 - Math.pow(1 - p, 3);
+				draw(to.map(function (n, i) { return from[i] + (n - from[i]) * e; }));
+				if (p < 1) frame = requestAnimationFrame(step);
+			})(start);
+		}
+		now = read(document.querySelector('.picks input[checked]'));
+		picks.forEach(function (input) {
+			input.addEventListener('change', function () { show(input); });
+			if (input.checked && !input.defaultChecked) show(input);
+		});
+	})();
+
+	// Receipts: open on tap, close on the button, Esc or a tap outside
+	document.querySelectorAll('[data-receipt]').forEach(function (button) {
+		button.addEventListener('click', function () { document.getElementById(button.dataset.receipt).showModal(); });
+	});
+	document.querySelectorAll('.receipt').forEach(function (receipt) {
+		receipt.addEventListener('click', function (e) { if (e.target === receipt) receipt.close(); });
+	});
+	</script>
 </body>
 </html>
